@@ -28,5 +28,6 @@ Step 9: Click on   PRINT  button to print the webpage.
 Step 10: Click on   RESET  button to refresh the webpage.
 
 Link :  https://elms-iitr.vlabs.ac.in/exp/energy-meter/theory.html
+<img width="1722" height="752" alt="image" src="https://github.com/user-attachments/assets/762096c0-add4-4388-90da-4ecd89f697d8" />
 
 
